@@ -1,5 +1,5 @@
 # Initial mockups
-To comment on a mockup, click the link underneath its title. 
+To comment on a mockup, click the link underneath its title. All mockups were created with [Pencil](http://pencil.evolus.vn/), an open source mockup tool.
 
 ## Shell (upon initial login)
 [Comment on this mockup...](/DavidAlt/VATumorBoard/issues/27)
