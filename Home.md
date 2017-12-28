@@ -1,5 +1,1 @@
-Welcome to the VATumorBoard wiki!
-
-## Site Directory
-* [Mockups](https://github.com/DavidAlt/VATumorBoard/wiki/Mockups)
-* [Other tumor board projects](https://github.com/DavidAlt/VATumorBoard/wiki/OtherTumorBoards)
+Welcome to the VATumorBoard wiki! See the "Pages" menu to the right for the site directory.
