@@ -1,4 +1,3 @@
-# Mockups v1
 **Comments from the 12/21/2017 meeting:**
 * Timelines 
   * timeline granularity: allow a few defaults, allow user to set time period
