@@ -14,22 +14,18 @@
   * "... you want to design ... for the reluctant practitioner"
 
 ## Shell (upon initial login)
-[Comment on this mockup...](/DavidAlt/VATumorBoard/issues/27)
 [[https://github.com/DavidAlt/VATumorBoard/blob/master/mockups/v1-shell.png|alt=shell]]
 
 
 ## Timeline (Problems and Medications
-[Comment on this mockup...](/DavidAlt/VATumorBoard/issues/28)
 [[https://github.com/DavidAlt/VATumorBoard/blob/master/mockups/v1-Timeline_ProblemsMeds.png|alt=timeline_problems_and_meds]]
 
 
 ## Timeline (Encounters and Procedures)
-[Comment on this mockup...](/DavidAlt/VATumorBoard/issues/29)
 [[https://github.com/DavidAlt/VATumorBoard/blob/master/mockups/v1-Timeline_EncountersProcs.png|alt=timeline_encounters_and_procedures]]
 
 
 ## Timeline (Diagnostics)
-[Comment on this mockup...](/DavidAlt/VATumorBoard/issues/30)
 [[https://github.com/DavidAlt/VATumorBoard/blob/master/mockups/v1-Timeline_Diagnostics.png|alt=timeline_diagnostics]]
 
 
