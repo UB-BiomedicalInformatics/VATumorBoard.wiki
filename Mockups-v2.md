@@ -27,8 +27,9 @@ The dropdown menu on the right doesn't match the one on the screen. Whoops.
 [[https://github.com/DavidAlt/VATumorBoard/blob/master/mockups/v2-patient_summary.png|alt=v2-patient_summary]]
 
 Could become "curated patient history," meaning:
-    1. There's a default set of events shown on timeline
-    2. If too detailed, docs could select what events to "mute" from the overview timeline.
-    3. If missing details, docs could go to "all events" timeline and add salient events to the overview timeline.
+
+1. There's a default set of events shown on timeline
+2. If too detailed, docs could select what events to "mute" from the overview timeline.
+3. If missing details, docs could go to "all events" timeline and add salient events to the overview timeline.
 
 All mockups were created with [Pencil](http://pencil.evolus.vn/), an open source mockup tool.
