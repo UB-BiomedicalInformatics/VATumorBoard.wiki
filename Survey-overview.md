@@ -1,5 +1,6 @@
 | Buer (pathology)                          | Manoj                                           | Shyamashree (rad/nuc med)                                  | Andy (onc/radonc) |
 |-------------------------------------------|-------------------------------------------------|------------------------------------------------------------|-------------------|
+|                                           |                                                 |                                                            | What # of patients presented ? |
 |                                           | Is a tumor board required for approp lung CA care? |                                                         |                   |
 |                                           | What is ideal # of people?                      |                                                            |                   |
 |                                           |                                                 | Any experience w/ virtual med?                             | *                 |
