@@ -2,28 +2,28 @@
 |-------------------------------------------|-------------------------------------------------|------------------------------------------------------------|-------------------|
 |                                           | Is a tumor board required for approp lung CA care? |                                                         |                   |
 |                                           | What is ideal # of people?                      |                                                            |                   |
-|                                           |                                                 | Any experience w/ virtual med?                             |                   |
+|                                           |                                                 | Any experience w/ virtual med?                             | *                 |
 | What can digital TB do to help you? / Will it improve workflow vs traditional? |            | Will VTB facilitate participation of diff specialists?     |                   |
-| Is curr. workflow a burden?               | How much prep time do YOU spend in EMR beforehand? | Can prep time be reduced by good dashboard?             |                   |
+| Is curr. workflow a burden?               | How much prep time do YOU spend in EMR beforehand? | Can prep time be reduced by good dashboard?             | *                 |
 | What is most labor intensive part?        | Prep time on presentation materials?            |                                                            |                   |
 |                                           | Prep time practicing presenting?                |                                                            |                   |
 |                                           | Time spent on face to face portion?             |                                                            |                   |
 |                                           | Time spend f-2-f with patient?                  |                                                            |                   |
 | Is pathologist particip. necessary?       | What disciplines are required?                  | What disciplines should be at tumor board?                 |                   |
 | Level of training                         |                                                 |                                                            |                   |
-|                                           | Are you comf. w/ secure messaging in ALL cases? | Would secure messaging (to capture communications) help?   |                   |
+|                                           | Are you comf. w/ secure messaging in ALL cases? | Would secure messaging (to capture communications) help?   | *                 |
 | Should your comments be captured?         | Should comments of all experts be captured?     | Should everything discussed be part of med record?         |                   |
-|                                           | When did you last particip in tumor board?      | How freq do you attend?                                    |                   |
+|                                           | When did you last particip in tumor board?      | How freq do you attend?                                    | *                 |
 |                                           |                                                 | If you don't, what would facilitate attendance?            |                   |
-|                                           |                                                 | How important are recent history/exam reports?             |                   |
-|                                           |                                                 | How important are prior imaging results?                   |                   |
-| In what format are path slides presented? | If you have a dx, is slide review NOT required? | Is it important to have path slides and genomics to review? |                  |
+|                                           |                                                 | How important are recent history/exam reports?             | *                 |
+|                                           |                                                 | How important are prior imaging results?                   | *                 |
+| In what format are path slides presented? | If you have a dx, is slide review NOT required? | Is it important to have path slides and genomics to review? | *                |
 | What would be preferred format to present slides? |                                         |                                                            |                   |
 | Should molec data be in your presentation? | Is molec/genet info requreid to make decision in lung CA case? |                                            |                   |
-| How granular should molec data be?        | How granular should molecular data be?          |                                                            |                   |
+| How granular should molec data be?        | How granular should molecular data be?          |                                                            |   *               |
 | Should flow cytom data be presented & how granular? |                                       |                                                            |                   |
-|                                           |                                                 | How important is grade + stage on dashboard?               |                   |
-|                                           |                                                 | How important is screening / other cancer info on dashboard? |                 |
+|                                           |                                                 | How important is grade + stage on dashboard?               |   *               |
+|                                           |                                                 | How important is screening / other cancer info on dashboard? |  *              |
 |                                           | Upload example dashboard?                       |                                                            |                   |
-| How likely are you to use digital tumor board? |                                            |                                                            |                   |
+| How likely are you to use digital tumor board? |                                            |                                                            |  *                |
 |                                           | Comments...                                     | Additional comments...                                     |                   |
