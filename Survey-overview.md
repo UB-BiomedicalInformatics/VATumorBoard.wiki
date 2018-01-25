@@ -4,7 +4,7 @@
 |                                           | Is a tumor board required for approp lung CA care? |                                                         |                   |
 |                                           | What is ideal # of people?                      |                                                            |                   |
 |                                           |                                                 | Any experience w/ virtual med?                             | *                 |
-| What can digital TB do to help you? / Will it improve workflow vs traditional? |            | Will VTB facilitate participation of diff specialists?     |                   |
+| What can digital TB do for you? / Will it improve workflow? |                               | Will VTB facilitate participation of diff specialists?     |                   |
 | Is curr. workflow a burden?               | How much prep time do YOU spend in EMR beforehand? | Can prep time be reduced by good dashboard?             | *                 |
 | What is most labor intensive part?        | Prep time on presentation materials?            |                                                            |                   |
 |                                           | Prep time practicing presenting?                |                                                            |                   |
