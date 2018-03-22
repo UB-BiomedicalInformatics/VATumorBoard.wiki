@@ -25,31 +25,31 @@ Full table
 
 | Buer (pathology)               | Manoj                          | Shyamashree (rad/nuc med)      | Andy (onc/radonc)              |notes                          |
 |--------------------------------|--------------------------------|--------------------------------|--------------------------------|-------------------------------|
-|                                |                                |                                | N patients presented ?         |                               |
-|                                | Is TB req for approp lung care?|                                |                                |                               |
-|                                | What is ideal # of people?     |                                |                                |                               |
-|                                |                                | Any experience w/ virtual med? | experience w/virtual collab    | & in what way?                |
-| What can VTB do / improve      |                                | Will VTB facil partic of specialists?|                          |                               |
-| Is curr. workflow a burden?    | prep time for YOU in EMR?      | prep time reduced by good dash?| What parts do you want automated? |                            |
-| What is most labor intensive?  | Prep on materials?             |                                |                                |                               |
-|                                | Prep time practicing?          |                                |                                |                               |
-|                                | Time face to face portion?     |                                |                                |                               |
-|                                | Time f-2-f with patient?       |                                |                                |                               |
-| Is pathol. partic. necessary?  | What disciplines are required? | What people should be at TB?   |                                |                               |
-| Level of training              |                                |                                |                                |                               |
-|                                | comf. w/ secure msg in ALL cases? | Would secure msg help?      | import of secure messaging?    |                               |
-| Should comments be captured?   | should comments be captured?   | What becomes part of record?   |                                |                               |
-|                                | last particip in TB?           | How freq do you attend?        | N sessions in last year?       | attend vs. participate        |
-|                                |                                | what would facil attendance?   |                                |                               |
-|                                |                                | import of recent hx/exam       | import of recent clinic notes? | maybe *last* clinic note      |
-|                                |                                | import of prior imaging        | import of rad reports? Images? | "how to incorporate"          |
+| ..                             | ..                             | ..                             | N patients presented ?         | ..                            |
+| ..                             | Is TB req for approp lung care?| ..                             | ..                             | ..                            |
+| ..                             | What is ideal # of people?     | ..                             | ..                             | ..                            |
+| ..                             | ..                             | Any experience w/ virtual med? | experience w/virtual collab    | & in what way?                |
+| What can VTB do / improve      | ..                             | Will VTB facil partic of specialists?| ..                       | ..                            |
+| Is curr. workflow a burden?    | prep time for YOU in EMR?      | prep time reduced by good dash?| What parts do you want automated? | ..                         |
+| What is most labor intensive?  | Prep on materials?             | ..                             | ..                             | ..                            |
+| ..                             | Prep time practicing?          | ..                             | ..                             | ..                            |
+| ..                             | Time face to face portion?     | ..                             | ..                             | ..                            |
+| ..                             | Time f-2-f with patient?       | ..                             | ..                             | ..                            |
+| Is pathol. partic. necessary?  | What disciplines are required? | What people should be at TB?   | ..                             | ..                            |
+| Level of training              | ..                             | ..                             | ..                             | ..                            |
+| ..                             | comf. w/ secure msg in ALL cases? | Would secure msg help?      | import of secure messaging?    | ..                            |
+| Should comments be captured?   | should comments be captured?   | What becomes part of record?   | ..                             | ..                            |
+| ..                             | last particip in TB?           | How freq do you attend?        | N sessions in last year?       | attend vs. participate        |
+| ..                             | ..                             | what would facil attendance?   | ..                             | ..                            |
+| ..                             | ..                             | import of recent hx/exam       | import of recent clinic notes? | maybe *last* clinic note      |
+| ..                             | ..                             | import of prior imaging        | import of rad reports? Images? | "how to incorporate"          |
 | what format are slides shown?  | If you have dx, is slide req?  | import of slides & genomics    | import path rpt, Slide, molec  | ditto                         |
-| What's preferred slide format? |                                |                                |                                |                               |
-| Should molec data be presented?| molec/genet required?          |                                |                                |                               |
-| How granular molec data?       | How granular molec data?       |                                | only FDA, off-label, trial, more| E.g. of what data looks like |
-| flow cytom shown & how granu?  |                                |                                |                                |                               |
-|                                |                                | import of gr/stage on dash?    | import of gr/stage on dash?    |                               |
-|                                |                                | import of other CA info on dash| What else on dash (checkboxes)?|                               |
-|                                | Upload example dashboard?      |                                |                                |                               |
-| How likely to use digital TB?  |                                |                                | How likely to use digital TB?  | & for what purpose?           |
-|                                | Comments...                    | Additional comments...         |                                |                               |
+| What's preferred slide format? | ..                             | ..                             | ..                             | ..                            |
+| Should molec data be presented?| molec/genet required?          | ..                             | ..                             | ..                            |
+| How granular molec data?       | How granular molec data?       | ..                             | only FDA, off-label, trial, more| E.g. of what data looks like |
+| flow cytom shown & how granu?  | ..                             | ..                             | ..                             | ..                            |
+| ..                             | ..                             | import of gr/stage on dash?    | import of gr/stage on dash?    | ..                            |
+| ..                             | ..                             | import of other CA info on dash| What else on dash (checkboxes)?| ..                            |
+| ..                             | Upload example dashboard?      | ..                             | ..                             | ..                            |
+| How likely to use digital TB?  | ..                             | ..                             | How likely to use digital TB?  | & for what purpose?           |
+| ..                             | Comments...                    | Additional comments...         | ..                             | ..                            |
