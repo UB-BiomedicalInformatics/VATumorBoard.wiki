@@ -33,3 +33,18 @@ Could become "curated patient history," meaning:
 3. If missing details, docs could go to "all events" timeline and add salient events to the overview timeline.
 
 All mockups were created with [Pencil](http://pencil.evolus.vn/), an open source mockup tool.
+
+**Proposed Elements for Patient Dashboard:**
+
+1. Identifiers
+2. Biopsy report (cancer type in a few words such as "papillary renal cell carcinoma")
+3. Stage and grade
+4. Few key dates in diagnosis, treatment
+5. Brief response to treatments
+6. Mutations (druggable only?)
+7. Comorbidities (e.g. cardiovascular, pulmonary)
+8. Radiology key image(s)
+9. Pathology key image(s)
+10. Risk predictions (once developed)?
+
+"Overview first. Zoom and filter. Then details on demand."
