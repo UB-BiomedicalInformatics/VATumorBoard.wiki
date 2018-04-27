@@ -2,27 +2,27 @@ Survey questions in categories
 ========
 
 1. Tumor board duties and responsibilities at your institution:
-    a. Overall how important is the tumor board to your work and to patient care?
-    b. How many people participate in a usual tumor board meeting?
-    c. Describe the various roles and responsibilities of tumor board members at your institution.
-    d. At a typical tumor board meeting how many patients are presented?
-    e. Describe your role and responsibilities with regard to the tumor board.
-    f. How many tumor board sessions did you participate in during the last year?
-    g. Describe your experience with virtual medicine.
+    1. Overall how important is the tumor board to your work and to patient care?
+    2. How many people participate in a usual tumor board meeting?
+    3. Describe the various roles and responsibilities of tumor board members at your institution.
+    4. At a typical tumor board meeting how many patients are presented?
+    5. Describe your role and responsibilities with regard to the tumor board.
+    6. How many tumor board sessions did you participate in during the last year?
+    7. Describe your experience with virtual medicine.
 
 2. Do you expect that software could help with any tumor board tasks?
-    a. If yes, describe the components of the tumor board that you believe would benefit.
-    b. If no, please explain.
+    1. If yes, describe the components of the tumor board that you believe would benefit.
+    2. If no, please explain.
 
 3. Structure of the tumor board application:
-    a. What data should be captured in the tumor board record (about the board's decisions)?
-    b. If the application allowd secure messaging among tumor board members, describe the potential role and importance of this feature.
-    b. What is the value and importance of the most recent subspecialist clinic note and quick access to it?
-    c. What is the preferred way to review clinical imaging? (Options: as a report, selected images only, detailed images, other)
-    d. What is the best way to review pathology? (as a report, selected images, whole slides for review)
-    e. What is the best way to review genomic data? (Mutations with approved drug only, mutations with off-label drug, mutations with open trial, or more detailed)
-    f. What is the importance of grading/staging on a patient dashboard?
-    g. What additional information should be added to the patient dashboard?
+    1. What data should be captured in the tumor board record (about the board's decisions)?
+    2. If the application allowd secure messaging among tumor board members, describe the potential role and importance of this feature.
+    3. What is the value and importance of the most recent subspecialist clinic note and quick access to it?
+    4. What is the preferred way to review clinical imaging? (Options: as a report, selected images only, detailed images, other)
+    5. What is the best way to review pathology? (as a report, selected images, whole slides for review)
+    6. What is the best way to review genomic data? (Mutations with approved drug only, mutations with off-label drug, mutations with open trial, or more detailed)
+    7. What is the importance of grading/staging on a patient dashboard?
+    8. What additional information should be added to the patient dashboard?
 
 4. How likely are you to use a virtual tumor board application as you understand it?
 
