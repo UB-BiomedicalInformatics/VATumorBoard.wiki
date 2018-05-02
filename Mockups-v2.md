@@ -48,3 +48,5 @@ All mockups were created with [Pencil](http://pencil.evolus.vn/), an open source
 10. Risk predictions (once developed)?
 
 "Overview first. Zoom and filter. Then details on demand."
+
+[[https://github.com/UB-BiomedicalInformatics/VATumorBoard/blob/master/mockups/v3-patient_summary.jpg|alt=v3-patient_summary]]
